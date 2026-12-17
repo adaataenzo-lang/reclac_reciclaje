@@ -38,7 +38,7 @@ def predecir(modelo, imagen):
 
 
 st.set_page_config(page_title="Clasificador de residuos", page_icon="♻️")
-st.title("♻️ Clasificador de residuos")
+st.title("♻️ Clasificador de residuos: EcoScan-AI")
 st.write("Toma o sube una foto de un residuo y descubre en qué recipiente va.")
 
 faltan = [a for a in ("keras_model.h5", "labels.txt") if not (CARPETA / a).exists()]
