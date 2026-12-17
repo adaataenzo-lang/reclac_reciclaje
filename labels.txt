@@ -1,0 +1,5 @@
+0 Vidrio y Metal
+1 Papel_Carton
+2 Plastico
+3 Organico
+4 Fondo
